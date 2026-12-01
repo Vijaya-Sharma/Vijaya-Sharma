@@ -5,7 +5,7 @@
 - 📫 How to reach me :(www.linkedin.com/in/vijaya-sharma-5ba81b209/)
 - I am working on GenAI projects and copilot.
 - I am working on RAGs and LLMs.
-- I am working on IBM Bob agents.
+- I am working on IBM Bob and agentic AI
 <!---
 Vijaya-Sharma/Vijaya-Sharma is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
